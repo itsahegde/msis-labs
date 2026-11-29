@@ -13,3 +13,6 @@ def bubblesort(arr):
 
 arr = [3,4,5,1,9,2,7,0,6]
 bubblesort(arr)
+
+# bubble sort is a simple sorting algorithm that repeatdely moves the largest element from the unsorted array into the sorted array on the right.
+# time complexity of bubble sort is O(n^2) in worst case and O(n) in best case.

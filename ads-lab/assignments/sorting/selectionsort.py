@@ -10,3 +10,7 @@ def sort(arr):
 
 arr = [3,4,5,1,9,2,7,0,6]
 sort(arr)
+
+# comparison based sorting algorithm which works by repeatdely finding the minimum element in the unsorted array 
+# and replacing it with the first unsorted element. 
+# It has a time complexity of O(n^2) and is not suitable for large datasets.

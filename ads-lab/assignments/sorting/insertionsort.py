@@ -14,3 +14,6 @@ def sort(arr):
 
 arr = [3,4,5,1,9,2,7,0,6]
 sort(arr)
+
+# insertion sort works by inserting the key into the correct position in the sorted array on the left.
+# time complexity of insertion sort is O(n^2) in worst case and O(n) in best case.
