@@ -38,6 +38,7 @@ plt.show()
 kmeans = KMeans(n_clusters = 5, init='k-means++', n_init=10, max_iter=300, random_state=67)
 y_kmeans = kmeans.fit_predict(x)
 
+
 colors = ['red', 'blue', 'green', 'yellow', 'orange']
 for i in range(5):
     plt.scatter(x[y_kmeans==i, 0], x[y_kmeans==i, 1], s=50, c=colors[i])
@@ -54,6 +55,7 @@ plt.show()
 import scipy.cluster.hierarchy as sch
 
 dendrogram = sch.dendrogram(sch.linkage (x, method = "ward"))
+
 plt.title('Dendrogram method')
 plt.xlabel('Customers')
 plt.ylabel('Euclidean distance')
